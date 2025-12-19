@@ -82,7 +82,7 @@ end
 
 getgenv().SilentAimbot = true
 
-local SilentAimTeams = {} -- เลือกได้หลายทีม
+local SilentAimTeams = {} 
 
 CombatTab:Dropdown({
 Title = "SilentAim Team",
